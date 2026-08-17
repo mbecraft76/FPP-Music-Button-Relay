@@ -3,15 +3,15 @@
     "name": "Press Button for Music",
     "author": "mbecraft76",
     "description": "Momentary button triggers two independent GPIO relays to each hold closed for a configurable duration, logs each press (with the song playing at the time) on a live dashboard, and emails a daily summary.",
-    "homeURL": "https://github.com/mbecraft76/fpp-plugin-RelayButton",
-    "srcURL": "https://github.com/mbecraft76/fpp-plugin-RelayButton.git",
-    "bugURL": "https://github.com/mbecraft76/fpp-plugin-RelayButton/issues",
+    "homeURL": "https://github.com/mbecraft76/FPP-Music-Button-Relay",
+    "srcURL": "https://github.com/mbecraft76/FPP-Music-Button-Relay.git",
+    "bugURL": "https://github.com/mbecraft76/FPP-Music-Button-Relay/issues",
     "allowUpdates": 1,
     "versions": [
         {
             "minFPPVersion": "10.0",
             "maxFPPVersion": "0",
-            "branch": "master",
+            "branch": "main",
             "sha": ""
         }
     ]
