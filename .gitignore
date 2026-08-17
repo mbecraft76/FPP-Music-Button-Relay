@@ -1,0 +1,5 @@
+# Built on-device by fpp_install.sh / preStart.sh against the target's own
+# FPP source tree - never something to commit, and it differs per platform.
+*.so
+*.o
+*.d
